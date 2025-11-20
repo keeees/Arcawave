@@ -1,0 +1,46 @@
+image: ubuntu
+
+build:
+  stage: build
+  # install the necessary build tools
+  variables:
+    GIT_SUBMODULE_STRATEGY: recursive
+  before_script:
+    - apt-get update
+    - apt-get install clang-9 -y
+    - apt-get install wget -y
+    - apt-get install make -y
+    - wget https://cmake.org/files/v3.18/cmake-3.18.1-Linux-x86_64.tar.gz
+    - tar xf cmake-3.18.1-Linux-x86_64.tar.gz
+    - export PATH="`pwd`/cmake-3.18.1-Linux-x86_64/bin:$PATH"
+    - export CC=/usr/bin/clang-9
+    - export CXX=/usr/bin/clang++-9
+  script:
+    - mkdir build
+    - cd build
+    - cmake -DCMAKE_BUILD_TYPE=Release ..
+    - make
+    - cd ..
+  artifacts:
+    paths:
+      - bin
+      - build/lib
+pages:
+  stage: build
+  before_script:
+    - apt-get update
+    - apt-get install -y doxygen
+  script:
+    - doxygen docs/Doxyfile.in
+    - mv docs/html/ public/
+  artifacts:
+    paths:
+      - public
+
+# run tests using the binary built before
+test:
+  stage: test
+  script:
+    - bin/tests
+
+

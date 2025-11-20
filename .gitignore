@@ -1,0 +1,22 @@
+
+# Build Directories
+bin/
+build/
+debug/
+release/
+docs/html/
+cmake-build-debug/
+cmake-build-release/
+
+# IDE Folders
+.vscode/
+.idea/
+.vs/
+
+# MacOS
+.DS_Store
+
+/testin Arca.vcxproj.user
+/testin Arca.vcxproj.filters
+/testin Arca.vcxproj
+/testin Arca.sln

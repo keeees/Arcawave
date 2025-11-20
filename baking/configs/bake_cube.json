@@ -1,0 +1,26 @@
+{
+    "object_path": "../assets/models/primitives/cube.obj",
+    "threads": 12,
+    "mode": 1,
+    "frequency": 1e9,
+    "polarization": [1, 0, 0, 0],
+    "inc_theta": [37, 10, -180],
+    "inc_phi": [1, 0, 90],
+    "inc_wrap": true,
+    "ref_theta": [37, 10, -180],
+    "ref_phi": [1, 0, 90],
+    "ref_wrap": true,
+    "x_symmetry": true,
+    "y_symmetry": true,
+    "z_symmetry": true,
+    "meshes":
+    [
+        {
+            "mesh": 0,
+            "partitions":
+            [
+                {"vertex": [0, 0, 0], "weight": 1.0, "enabled": true}
+            ]
+        }
+    ]
+}

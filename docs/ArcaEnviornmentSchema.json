@@ -1,0 +1,93 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Environment",
+  "description": "Describes an environment to be loaded into the ArcaWave simulator, enumerating its objects and thier instances",
+  "type": "object",
+  "properties": {
+    "objects": {
+      "description": "Each element in array is a path to the object's model",
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "instances": {
+      "description": "List of all instances of all objects",
+      "type": "array",
+      "items": {"$ref": "#/definitions/instance"}
+    },
+    "scene_description": {
+      "description": "List of poses for all instances",
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/instance_description"}
+    }
+  },
+  "definitions": {
+    "instance": {
+      "type": "object",
+      "required": ["object_index", "instance_type"],
+      "properties": {
+        "object_index": {
+          "type": "integer",
+          "description": "Index of object instance is of"
+        },
+        "instance_type": {
+          "type": "integer",
+          "description": "0 for static instance, 1 for dynamic instance"
+        }
+      }
+    },
+    "instance_description": {
+      "type": "object",
+      "description": "This object describes all the poses and velocities an instance takes",
+      "required": [
+        "instance_index",
+        "poses",
+        "velocities"
+      ],
+      "properties": {
+        "instance_id": {"type": "integer"},
+        "poses": {
+          "type": "array",
+          "description": "List of all poses the instance takes",
+          "items": {"$ref": "#/definitions/pose"}
+        },
+        "velocities": {
+          "type": "array",
+          "description": "List of all velocities the object takes",
+          "items": {"$ref": "#/definitions/velocity"}
+        }
+      }
+    },
+    "pose": {
+      "type": "object",
+      "properties": {
+        "position": {
+          "type": "array",
+          "description": "x y z vector as an array",
+          "items": {"type": "number"}
+        },
+        "orientation": {
+          "type": "array",
+          "description": "Left handed rotation matrix, in column major format, y is up",
+          "items": {"type": "number"}
+        }
+      }
+    },
+    "velocity": {
+      "type": "object",
+      "properties": {
+        "translational": {
+          "type": "array",
+          "description": "x y z vector as an array",
+          "items": {"type": "number"}
+        },
+        "rotational": {
+          "type": "array",
+          "description": "x y z vector as an array",
+          "items": {"type": "number"}
+        }
+      }
+    }
+  },
+  "required": ["objects", "instances"]
+}

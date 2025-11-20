@@ -1,0 +1,27 @@
+{
+    "radar_params": 
+    {
+        "orientation": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0],
+        "tx_position": [0.0, 0.0, 0.0],
+        "tx_width": 1,
+        "tx_height": 1,
+        "rx_position": [0.0, 0.0, 0.5],
+        "rx_width": 64,
+        "rx_height": 1
+    },
+    "objects":
+    [
+        "../assets/baked/sphere/sphere"
+    ],
+    "instances":
+    [
+        {
+            "object_index": 0,
+            "is_dynamic": false,
+            "position": [20.0, 10.0, 0.0],
+            "orientation": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0],
+            "translational": [0.0, 0.0, 0.0],
+            "rotational": [0.0, 0.0, 0.0]
+        }
+    ]
+}

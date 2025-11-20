@@ -1,0 +1,156 @@
+{
+    "object_path": "../assets/models/vehicles/car_013/car_013.obj",
+    "threads": 12,
+    "mode": 1,
+    "frequency": 1e9,
+    "polarization": [1, 0, 0, 0],
+    "inc_theta": [37, 10, -180],
+    "inc_phi": [5, 18, 45],
+    "inc_wrap": true,
+    "ref_theta": [37, 10, -180],
+    "ref_phi": [5, 18, 45],
+    "ref_wrap": true,
+    "x_symmetry": true,
+    "y_symmetry": false,
+    "z_symmetry": false,
+    "meshes":
+    [
+        {
+            "mesh": 0,
+            "partitions":
+            [
+                {"vertex": [0.557, 0.616, -1.718], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 1,
+            "partitions":
+            [
+                {"vertex": [0.557, 0.774, 1.688], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 2,
+            "partitions":
+            [
+                {"vertex": [0.557, 0.774, 1.688], "weight": 1.0, "enabled": true},
+                {"vertex": [0.597, 0.333, -1.764], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 3,
+            "partitions":
+            [
+                {"vertex": [0, 0, 0], "weight": 1.0, "enabled": false}
+            ]
+        },
+        {
+            "mesh": 4,
+            "partitions":
+            [
+                {"vertex": [0.725, 0.288, 1.407], "weight": 1.0, "enabled": true},
+                {"vertex": [0.725, 0.288, -1.213], "weight": 1.0, "enabled": true},
+                {"vertex": [0, 0.427, -1.627], "weight": 1.0, "enabled": true},
+                {"vertex": [0, 0.427, 0.105], "weight": 1.0, "enabled": true},
+                {"vertex": [0, 0.795, 1.779], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 5,
+            "partitions":
+            [
+                {"vertex": [0.725, 0.288, 1.407], "weight": 1.0, "enabled": true},
+                {"vertex": [0.725, 0.288, -1.213], "weight": 1.0, "enabled": true},
+                {"vertex": [0, 0.795, 1.779], "weight": 1.0, "enabled": false},
+                {"vertex": [0, 0.443, -1.839], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 6,
+            "partitions":
+            [
+                {"vertex": [0, 0, 0], "weight": 1.0, "enabled": false}
+            ]
+        },
+        {
+            "mesh": 7,
+            "partitions":
+            [
+                {"vertex": [0.725, 0.288, 1.407], "weight": 1.0, "enabled": true},
+                {"vertex": [0.725, 0.288, -1.213], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 8,
+            "partitions":
+            [
+                {"vertex": [0.725, 0.288, 1.407], "weight": 1.0, "enabled": true},
+                {"vertex": [0.725, 0.288, -1.213], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 9,
+            "partitions":
+            [
+                {"vertex": [0.361, 0.443, -1.501], "weight": 1.0, "enabled": true},
+                {"vertex": [0.573, 0.443, 0.219], "weight": 1.0, "enabled": true},
+                {"vertex": [0.447, 0.671, 1.627], "weight": 1.0, "enabled": true},
+                {"vertex": [0, 1.206, 0.691], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 10,
+            "partitions":
+            [
+                {"vertex": [0.604, 0.612, -1.592], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 11,
+            "partitions":
+            [
+                {"vertex": [0, 0.306, -1.793], "weight": 1.0, "enabled": true},
+                {"vertex": [0, 1.004, -0.503], "weight": 1.0, "enabled": true},
+                {"vertex": [0, 1.004, 1.732], "weight": 1.0, "enabled": true},
+                {"vertex": [0.473, 1.049, 0.444], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 12,
+            "partitions":
+            [
+                {"vertex": [0.558, 0.381, -1.761], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 13,
+            "partitions":
+            [
+                {"vertex": [0.558, 0.314, 1.814], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 14,
+            "partitions":
+            [
+                {"vertex": [0.752, 0.314, 0.069], "weight": 1.0, "enabled": true},
+                {"vertex": [0, 0.952, -0.982], "weight": 1.0, "enabled": false},
+                {"vertex": [0, 0.167, 1.899], "weight": 1.0, "enabled": false}
+            ]
+        },
+        {
+            "mesh": 15,
+            "partitions":
+            [
+                {"vertex": [0.981, 0.889, -0.669], "weight": 1.0, "enabled": true}
+            ]
+        },
+        {
+            "mesh": 16,
+            "partitions":
+            [
+                {"vertex": [0, 0, 0], "weight": 1.0, "enabled": false}
+            ]
+        }
+    ]
+}
